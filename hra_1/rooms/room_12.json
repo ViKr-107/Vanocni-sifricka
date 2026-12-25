@@ -1,0 +1,77 @@
+{
+    "doors":
+    [
+        {
+            "sprite": "door.png",
+            "pos": [450,50],
+            "size": [20,20],
+            "destinations": [6]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [70,200],
+            "size": [20,20],
+            "destinations": [7]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [400,350],
+            "size": [20,20],
+            "destinations": [5,7]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [200,350],
+            "size": [20,20],
+            "destinations": [14]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [530,200],
+            "size": [20,20],
+            "destinations": [5,6]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [150,50],
+            "size": [20,20],
+            "destinations": [6,7]
+        }
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "totem.png",
+            "size": [30,90],
+            "pos": [300,100]
+        },
+        {
+            "sprite": "ice_spike.png",
+            "size": [30,50],
+            "pos": [120,200]
+        },
+        {
+            "sprite": "ice_spike.png",
+            "size": [30,50],
+            "pos": [480,200]
+        }
+    ],
+    "entities":[
+        {
+            "type": "Enemy",
+            "id": 4,
+            "pos": [230,100] 
+        },
+        {
+            "type": "Enemy",
+            "id": 7,
+            "pos": [60,330] 
+        },
+        {
+            "type": "Enemy",
+            "id": 7,
+            "pos": [500,70] 
+        }
+    ],
+    "text": "You smell mistletoe"
+}

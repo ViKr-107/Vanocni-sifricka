@@ -1,0 +1,43 @@
+{
+    "doors":
+    [
+        {
+            "sprite": "door.png",
+            "pos": [100,350],
+            "size": [20,20],
+            "destinations": [9]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [500,350],
+            "size": [20,20],
+            "destinations": [4]
+        }
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "ice_spike.png",
+            "size": [20,30],
+            "pos": [100,100]
+        },
+        {
+            "sprite": "tree.png",
+            "size": [30,50],
+            "pos": [300,340]
+        }
+    ],
+    "entities":[
+        {
+            "type": "Enemy",
+            "id": 1,
+            "pos": [450,250]
+        },
+        {
+            "type": "Enemy",
+            "id": 4,
+            "pos": [50,50] 
+        }
+    ],
+    "text": "Its getting chilly"
+}

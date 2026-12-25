@@ -1,0 +1,91 @@
+{
+    "doors":
+    [
+        {
+            "sprite": "door.png",
+            "pos": [250,50],
+            "size": [20,20],
+            "destinations": [2]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [30,210],
+            "size": [20,20],
+            "destinations": [2]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [167,303],
+            "size": [20,20],
+            "destinations": [2]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [184,485],
+            "size": [20,20],
+            "destinations": [2]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [405,236],
+            "size": [20,20],
+            "destinations": [2]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [491,141],
+            "size": [20,20],
+            "destinations": [2]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [576,372],
+            "size": [20,20],
+            "destinations": [2]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [267,140],
+            "size": [20,20],
+            "destinations": [2]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [513,282],
+            "size": [20,20],
+            "destinations": [0]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [341,268],
+            "size": [20,20],
+            "destinations": [2]
+        }
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "wall.png",
+            "size": [30,30],
+            "pos": [151,140]
+        },
+        {
+            "sprite": "tree.png",
+            "size": [50,50],
+            "pos": [411,201]
+        }
+    ],
+    "entities":[
+        {
+            "type": "Enemy",
+            "id": 4,
+            "pos": [333,69] 
+        },
+        {
+            "type": "Enemy",
+            "id": 4,
+            "pos": [67,302] 
+        }
+    ],
+    "text": "This is weird"
+}

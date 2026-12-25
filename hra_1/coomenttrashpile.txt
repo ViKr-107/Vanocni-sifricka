@@ -1,0 +1,4 @@
+(1,0):[wall.right-mover.right,mover.left-wall.left], #! positive value, for fitting inside 
+(-1,0):[mover.left-wall.left,wall.right-mover.right],
+(0,1):[wall.bottom-mover.bottom,wall.top-mover.top],
+(0,-1):[wall.top-mover.top,wall.bottom-mover.bottom],

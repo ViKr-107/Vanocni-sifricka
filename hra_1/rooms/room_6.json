@@ -1,0 +1,48 @@
+{
+    "doors":
+    [
+        {
+            "sprite": "door.png",
+            "pos": [450,50],
+            "size": [20,20],
+            "destinations": [11]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [150,350],
+            "size": [20,20],
+            "destinations": [13]
+        }
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "ice_spike.png",
+            "size": [30,10],
+            "pos": [400,200]
+        },
+        {
+            "sprite": "tree.png",
+            "size": [20,60],
+            "pos": [50,250]
+        }
+    ],
+    "entities":[
+        {
+            "type": "Enemy",
+            "id": 2,
+            "pos": [400,290] 
+        },
+        {
+            "type": "Enemy",
+            "id": 2,
+            "pos": [260,220] 
+        },
+        {
+            "type": "Enemy",
+            "id": 4,
+            "pos": [500,350] 
+        }
+    ],
+    "text": "Wrong door again"
+}

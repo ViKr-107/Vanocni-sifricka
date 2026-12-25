@@ -1,0 +1,6 @@
+WIDTH = 600
+HEIGHT = 400
+GUI_H = 50
+FPS = 60
+SLIDE_FACT = 0.5
+    

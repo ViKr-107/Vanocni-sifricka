@@ -1,0 +1,53 @@
+{
+    "doors":
+    [
+        {
+            "sprite": "door.png",
+            "pos": [280,200],
+            "size": [20,20],
+            "destinations": [6]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [320,200],
+            "size": [20,20],
+            "destinations": [4]
+        }
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "ice_spike.png",
+            "size": [10,25],
+            "pos": [40,50]
+        },
+        {
+            "sprite": "ice_spike.png",
+            "size": [50,200],
+            "pos": [500,250]
+        },
+        {
+            "sprite": "stone.png",
+            "size": [20,20],
+            "pos": [80,250]
+        }
+    ],
+    "entities":[
+        {
+            "type": "Enemy",
+            "id": 1,
+            "pos": [300,330] 
+        },
+        {
+            "type": "Enemy",
+            "id": 1,
+            "pos": [520,340] 
+        },
+        {
+            "type": "Enemy",
+            "id": 5,
+            "pos": [410,100] 
+        }
+    ],
+    "text": "You feel lost"
+}

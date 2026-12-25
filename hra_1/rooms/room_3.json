@@ -1,0 +1,74 @@
+{
+    "doors":
+    [
+        {
+            "sprite": "door.png",
+            "pos": [100,100],
+            "size": [20,20],
+            "destinations": [5]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [500,40],
+            "size": [20,20],
+            "destinations": [2]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [300,320],
+            "size": [20,20],
+            "destinations": [8]
+        }
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "tree.png",
+            "size": [20,20],
+            "pos": [300,170]
+        },
+        {
+            "sprite": "tree.png",
+            "size": [20,20],
+            "pos": [480,370]
+        },
+        {
+            "sprite": "tree.png",
+            "size": [20,20],
+            "pos": [280,360]
+        },
+        {
+            "sprite": "tree.png",
+            "size": [20,20],
+            "pos": [150,150]
+        },
+        {
+            "sprite": "tree.png",
+            "size": [20,20],
+            "pos": [510,100]
+        },
+        {
+            "sprite": "tree.png",
+            "size": [20,20],
+            "pos": [550,340]
+        },
+        {
+            "sprite": "tree.png",
+            "size": [20,20],
+            "pos": [340,230]
+        }
+    ],
+    "entities":[
+        {
+            "type": "Enemy",
+            "id": 5,
+            "pos": [50,300] 
+        },
+        {
+            "type": "Enemy",
+            "id": 6,
+            "pos": [60,310] 
+        }        
+    ],
+    "text": "Is this a forest?"
+}

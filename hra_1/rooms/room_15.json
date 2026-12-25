@@ -1,0 +1,15 @@
+{
+    "doors":
+    [
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "christmas_tree.png",
+            "size": [80,80],
+            "pos": [300,50]
+        }
+    ],
+    "entities":[],
+    "text": "Tady ma byt kod"
+}

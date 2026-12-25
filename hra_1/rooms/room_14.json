@@ -1,0 +1,42 @@
+{
+    "doors":
+    [
+        {
+            "sprite": "door.png",
+            "pos": [300,50],
+            "size": [40,40],
+            "destinations": [15]
+        }
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "totem.png",
+            "size": [20,60],
+            "pos": [100,100]
+        },
+        {
+            "sprite": "totem.png",
+            "size": [20,60],
+            "pos": [500,100]
+        },
+        {
+            "sprite": "totem.png",
+            "size": [20,60],
+            "pos": [100,300]
+        },
+        {
+            "sprite": "totem.png",
+            "size": [20,60],
+            "pos": [500,300]
+        }
+    ],
+    "entities":[
+        {
+            "type": "Boss",
+            "id": 8,
+            "pos": [300,80] 
+        }
+    ],
+    "text": "Boss room"
+}

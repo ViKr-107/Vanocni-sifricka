@@ -1,0 +1,43 @@
+{
+    "doors":
+    [
+        {
+            "sprite": "door.png",
+            "pos": [80,50],
+            "size": [20,20],
+            "destinations": [10]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [400,350],
+            "size": [20,20],
+            "destinations": [7,11]
+        }
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "wall.png",
+            "size": [300,40],
+            "pos": [300,270]
+        },
+        {
+            "sprite": "stone.png",
+            "size": [40,50],
+            "pos": [400,120]
+        }
+    ],
+    "entities":[
+        {
+            "type": "Enemy",
+            "id": 1,
+            "pos": [300,70] 
+        },
+        {
+            "type": "Enemy",
+            "id": 5,
+            "pos": [80,300] 
+        }
+    ],
+    "text": "Great wall of China"
+}

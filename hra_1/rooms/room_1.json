@@ -1,0 +1,27 @@
+{
+    "doors":
+    [
+        {
+            "sprite": "door.png",
+            "pos": [250,50],
+            "size": [20,20],
+            "destinations": [2]
+        }
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "tree.png",
+            "size": [20,40],
+            "pos": [100,200]
+        },
+        {
+            "sprite": "stone.png",
+            "size": [20,20],
+            "pos": [500,200]
+        }
+    ],
+    "entities":[
+    ],
+    "text": "Good luck"
+}

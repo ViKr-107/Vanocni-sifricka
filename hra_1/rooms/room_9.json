@@ -1,0 +1,50 @@
+{
+    "doors":
+    [
+        {
+            "sprite": "door.png",
+            "pos": [250,50],
+            "size": [20,20],
+            "destinations": [8]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [250,250],
+            "size": [20,20],
+            "destinations": [11]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [350,50],
+            "size": [20,20],
+            "destinations": [12]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [350,250],
+            "size": [20,20],
+            "destinations": [8]
+        }
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "ice_spike.png",
+            "size": [20,50],
+            "pos": [350,150]
+        },
+        {
+            "sprite": "tree.png",
+            "size": [20,50],
+            "pos": [250,150]
+        }
+    ],
+    "entities":[
+        {
+            "type": "Boss",
+            "id": 8,
+            "pos": [300,330] 
+        }
+    ],
+    "text": "Mini-boss: Snowman"
+}

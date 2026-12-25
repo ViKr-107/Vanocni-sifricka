@@ -1,0 +1,38 @@
+{
+    "doors":
+    [
+        {
+            "sprite": "door.png",
+            "pos": [50,200],
+            "size": [20,20],
+            "destinations": [3]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [500,200],
+            "size": [20,20],
+            "destinations": [5]
+        }
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "tree.png",
+            "size": [20,40],
+            "pos": [180,300]
+        },
+        {
+            "sprite": "stone.png",
+            "size": [60,60],
+            "pos": [200,80]
+        }
+    ],
+    "entities":[
+        {
+            "type": "Enemy",
+            "id": 2,
+            "pos": [500,70] 
+        }
+    ],
+    "text": "Kill, kill, repeat"
+}

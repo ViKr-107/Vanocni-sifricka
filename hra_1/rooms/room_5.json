@@ -1,0 +1,66 @@
+{
+    "doors":
+    [
+        {
+            "sprite": "door.png",
+            "pos": [100,100],
+            "size": [20,20],
+            "destinations": [7]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [500,100],
+            "size": [20,20],
+            "destinations": [8]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [500,300],
+            "size": [20,20],
+            "destinations": [3]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [100,300],
+            "size": [20,20],
+            "destinations": [4]
+        }
+
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "slime.png",
+            "size": [30,30],
+            "pos": [130,190]
+        }
+    ],
+    "entities":[
+        {
+            "type": "Enemy",
+            "id": 5,
+            "pos": [210,250] 
+        },
+        {
+            "type": "Enemy",
+            "id": 5,
+            "pos": [480,270] 
+        },
+        {
+            "type": "Enemy",
+            "id": 5,
+            "pos": [510,100] 
+        },
+        {
+            "type": "Enemy",
+            "id": 6,
+            "pos": [60,80] 
+        },
+        {
+            "type": "Enemy",
+            "id": 6,
+            "pos": [300,80] 
+        }
+    ],
+    "text": "Hey, that slime is fake"
+}

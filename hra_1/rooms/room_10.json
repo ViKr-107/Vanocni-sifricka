@@ -1,0 +1,43 @@
+{
+    "doors":
+    [
+        {
+            "sprite": "door.png",
+            "pos": [340,70],
+            "size": [20,20],
+            "destinations": [2]
+        },
+        {
+            "sprite": "door.png",
+            "pos": [340,240],
+            "size": [20,20],
+            "destinations": [11]
+        }
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "stone.png",
+            "size": [20,20],
+            "pos": [120,120]
+        },
+        {
+            "sprite": "stone.png",
+            "size": [30,30],
+            "pos": [80,300]
+        }
+    ],
+    "entities":[
+        {
+            "type": "Boss",
+            "id": 3,
+            "pos": [460,90] 
+        },
+        {
+            "type": "Enemy",
+            "id": 6,
+            "pos": [90,350] 
+        }
+    ],
+    "text": "Mini-boss: Mitosis"
+}

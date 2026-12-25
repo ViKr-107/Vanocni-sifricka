@@ -1,0 +1,38 @@
+{
+    "doors":
+    [
+        {
+            "sprite": "door.png",
+            "pos": [50,50],
+            "size": [20,20],
+            "destinations": [1]
+        }
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "mystery.png",
+            "size": [50,100],
+            "pos": [100,200]
+        },
+        {
+            "sprite": "mystery.png",
+            "size": [50,100],
+            "pos": [500,200]
+        }
+    ],
+    "entities":
+    [
+        {
+            "type": "Enemy",
+            "id": 1,
+            "pos": [450,250] 
+        },
+        {
+            "type": "Enemy",
+            "id": 2,
+            "pos": [50,250] 
+        }
+    ],
+    "text": "Secret room"
+}

@@ -1,0 +1,52 @@
+{
+    "doors":
+    [
+        {
+            "sprite": "door.png",
+            "pos": [250,50],
+            "size": [20,20],
+            "destinations": [3,5]
+        }
+    ],
+    "shapes":
+    [
+        {
+            "sprite": "wall.png",
+            "size": [30,200],
+            "pos": [200,200]
+        },
+        {
+            "sprite": "wall.png",
+            "size": [30,200],
+            "pos": [400,200]
+        },
+        {
+            "sprite": "wall.png",
+            "size": [200,30],
+            "pos": [300,100]
+        },
+        {
+            "sprite": "wall.png",
+            "size": [110,20],
+            "pos": [80,300]
+        },
+        {
+            "sprite": "stone.png",
+            "size": [60,30],
+            "pos": [500,330]
+        }
+    ],
+    "entities":[
+        {
+            "type": "Enemy",
+            "id": 1,
+            "pos": [450,70] 
+        },
+        {
+            "type": "Enemy",
+            "id": 1,
+            "pos": [100,90] 
+        }
+    ],
+    "text": "Ruins"
+}
