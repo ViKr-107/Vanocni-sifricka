@@ -1,5 +1,6 @@
 import pygame
 import math_utils
+from paths import resource_path
 
 #* shot_template: damage, speed, spread, size, delay
 shot_template = tuple[int,float,float,int,int]
@@ -8,8 +9,8 @@ class Shot(pygame.sprite.Sprite):
     def __init__(self, damage: int, speed: tuple[float,float], cord:tuple[float,float], size: int, players: bool = False): #Todo: add masks instead of rects, so that non square sprites can be used
         super().__init__()
         #sprite
-        if(players): self.image = pygame.image.load("sprites/white_sphere.png").convert()
-        else: self.image = pygame.image.load("sprites/red_sphere.png").convert()
+        if(players): self.image = pygame.image.load(resource_path("sprites/white_sphere.png")).convert()
+        else: self.image = pygame.image.load(resource_path("sprites/red_sphere.png")).convert()
         self.image = pygame.transform.scale(self.image,(size, size))
 
         #values

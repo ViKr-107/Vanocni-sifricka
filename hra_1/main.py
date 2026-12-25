@@ -6,7 +6,7 @@ import settings
 # Inicializácia
 pygame.init()
 screen = pygame.display.set_mode((settings.WIDTH, settings.HEIGHT+settings.GUI_H))
-pygame.display.set_caption("pygame")
+pygame.display.set_caption("Vanocni_sifra_game")
 clock = pygame.time.Clock()
 pygame.key.set_repeat(50, 50)
 font = pygame.font.Font('freesansbold.ttf', int(settings.HEIGHT/10))

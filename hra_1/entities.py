@@ -7,12 +7,14 @@ from projectiles import Projectiles, Attack, shot_template
 from math_utils import normalize, offset_vec
 from menu import Gui_menu
 
+from paths import resource_path
+
 floor: float = 5*settings.HEIGHT/6
         
 class Player_sprite(pygame.sprite.Sprite):
     def __init__(self, cord: tuple[float,float]):
         super().__init__()
-        self.image = pygame.image.load("sprites/player.png").convert_alpha()
+        self.image = pygame.image.load(resource_path("sprites/player.png")).convert_alpha()
         self.image = pygame.transform.scale(self.image, (min(settings.WIDTH,settings.HEIGHT)/10,min(settings.WIDTH,settings.HEIGHT)/10))
         self.rect = self.image.get_rect(center = cord)
 
@@ -92,7 +94,7 @@ class Entity(pygame.sprite.Sprite):
         
         #* from entity type
         data = self.parse_entity_data(self.datas, id, self.__class__.__name__)
-        self.image: pygame.surface.Surface = pygame.image.load(data["image"]).convert_alpha()
+        self.image: pygame.surface.Surface = pygame.image.load(resource_path(data["image"])).convert_alpha()
         self.image = pygame.transform.scale(self.image, (min(settings.WIDTH,settings.HEIGHT)/10,min(settings.WIDTH,settings.HEIGHT)/10))
         #!apply scaling relative to window size
         self.rect: pygame.rect.Rect = self.image.get_rect(center = (self.pos[0],self.pos[1]))
@@ -100,7 +102,7 @@ class Entity(pygame.sprite.Sprite):
     def parse_entity_data(self, datas, id:int, type:str):
         #! add monitor size based scaling
         if(datas == None):
-            with open("entities.json","r") as file:
+            with open(resource_path("entities.json"),"r") as file:
                 datas = json.load(file)
         data = datas[str(id)]
         if(not type in data["types"]):
@@ -149,7 +151,7 @@ class Enemy(Entity): #! all child classes have to have attack
         
         #* from entity type
         data = self.parse_entity_data(self.datas, id, self.__class__.__name__)
-        self.image: pygame.surface.Surface = pygame.image.load("sprites/"+data["image"]).convert_alpha()
+        self.image: pygame.surface.Surface = pygame.image.load(resource_path("sprites/"+data["image"])).convert_alpha()
         self.image = pygame.transform.scale(self.image, (min(settings.WIDTH,settings.HEIGHT)/10,min(settings.WIDTH,settings.HEIGHT)/10))
         #!apply scaling relative to window size
         self.rect: pygame.rect.Rect = self.image.get_rect(center = (self.pos[0],self.pos[1]))
@@ -255,7 +257,7 @@ class Boss(Enemy):
         
         #* from entity type
         data = self.parse_entity_data(self.datas, id, self.__class__.__name__)
-        self.image: pygame.surface.Surface = pygame.image.load("sprites/"+data["image"]).convert_alpha()
+        self.image: pygame.surface.Surface = pygame.image.load(resource_path("sprites/"+data["image"])).convert_alpha()
         self.image = pygame.transform.scale(self.image, (min(settings.WIDTH,settings.HEIGHT)/10,min(settings.WIDTH,settings.HEIGHT)/10))
         #!apply scaling relative to window size
         self.rect: pygame.rect.Rect = self.image.get_rect(center = (self.pos[0],self.pos[1]))

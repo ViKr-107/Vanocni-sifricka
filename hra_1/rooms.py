@@ -2,6 +2,7 @@ import json
 import pygame
 from settings import HEIGHT,WIDTH
 from entities import Entity, Enemy, Boss
+from paths import resource_path
 
 def parse_room(file_id: str | int):
     #! add monitor size based scaling
@@ -16,7 +17,7 @@ def parse_room(file_id: str | int):
         id = file_id
     else: return
     #create
-    with open("rooms/"+name,"r") as file:
+    with open(resource_path("rooms/")+name,"r") as file:
         data = json.load(file)
         r = Room(data)
         rooms[id] = r
@@ -49,11 +50,11 @@ class Room:
 
         for obj in data["shapes"]:
             self.objects.append(
-                Object(pygame.image.load("sprites/"+obj["sprite"]).convert_alpha(), tuple(obj["pos"]), tuple(obj["size"]))
+                Object(pygame.image.load(resource_path("sprites/"+obj["sprite"])).convert_alpha(), tuple(obj["pos"]), tuple(obj["size"]))
                 )
         for obj in data["doors"]:
             self.doors.append(
-                Door(pygame.image.load("sprites/"+obj["sprite"]).convert_alpha(), tuple(obj["pos"]), tuple(obj["size"]), obj["destinations"])
+                Door(pygame.image.load(resource_path("sprites/"+obj["sprite"])).convert_alpha(), tuple(obj["pos"]), tuple(obj["size"]), obj["destinations"])
                 )
         for ent in data["entities"]:
             self.parse_entity(ent)
@@ -62,7 +63,7 @@ class Room:
         self.text = data["text"]
     
     def get_walls(self) -> list[Object]:
-        image = pygame.image.load("sprites/wall.png").convert_alpha()
+        image = pygame.image.load(resource_path("sprites/wall.png")).convert_alpha()
         wall_left = Object(image, (0,HEIGHT/2), (20,HEIGHT))
         wall_right = Object(image, (WIDTH,HEIGHT/2), (20,HEIGHT))
         wall_top = Object(image, (WIDTH/2,0), (WIDTH,20))
